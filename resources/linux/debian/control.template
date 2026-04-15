@@ -1,0 +1,18 @@
+Package: @@NAME@@
+Version: @@VERSION@@
+Section: devel
+Depends: @@DEPENDS@@
+Recommends: @@RECOMMENDS@@
+Priority: optional
+Architecture: @@ARCHITECTURE@@
+Maintainer: SU10 <support@su10.ru>
+Homepage: https://github.com/su10/platform
+Installed-Size: @@INSTALLEDSIZE@@
+Provides: su10-@@NAME@@
+Conflicts: su10-@@NAME@@
+Replaces: su10-@@NAME@@
+Description: SU10 Platform. Construction management system.
+ SU10 Platform is a unified workspace for construction project management,
+ estimation, procurement and documentation workflows.
+ See https://github.com/su10/platform for installation
+ instructions and FAQ.

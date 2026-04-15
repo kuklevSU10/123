@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+	<id>@@NAME@@.desktop</id>
+	<metadata_license>@@LICENSE@@</metadata_license>
+	<project_license>@@LICENSE@@</project_license>
+	<name>@@NAME_LONG@@</name>
+	<url type="homepage">https://github.com/su10/platform</url>
+	<summary>SU10 Platform. Construction management system.</summary>
+	<description>
+		<p>SU10 Platform is a unified workspace for construction project management, estimation, procurement and technical documentation workflows.</p>
+	</description>
+</component>
